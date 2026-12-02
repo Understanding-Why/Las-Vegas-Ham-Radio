@@ -1,0 +1,6 @@
+{
+  "name": "Vegas Ham Radio",
+  "description": "Mobile-first amateur radio console for Las Vegas & Southern Nevada featuring W7RPT/AllStarLink live monitoring, Sin City Repeater Group directory & map, KC2G HF propagation, NOAA space weather, QRZ callsign lookup, and club resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
